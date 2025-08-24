@@ -1,0 +1,730 @@
+{
+  "schoolName": "B. M. Union School & College",
+  "examName": "Test Examination - 2025",
+  "roomDetails": [
+    {
+      "roomNo": "109",
+      "capacity": 28,
+      "columns": 2,
+      "rows": 14,
+      "students": [
+        {
+          "Column 1": [
+            {
+              "class/section": "X-A1",
+              "roll": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14
+              ],
+              "total_students": 14
+            }
+          ],
+          "Column 2": [
+            {
+              "class/section": "X-A(BS)",
+              "roll": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14
+              ],
+              "total_students": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "roomNo": "112",
+      "capacity": 28,
+      "columns": 2,
+      "rows": 14,
+      "students": [
+        {
+          "Column 1": [
+            {
+              "class/section": "X-A1",
+              "roll": [
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28
+              ],
+              "total_students": 14
+            }
+          ],
+          "Column 2": [
+            {
+              "class/section": "X-A(BS)",
+              "roll": [
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28
+              ],
+              "total_students": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "roomNo": "113",
+      "capacity": 28,
+      "columns": 2,
+      "rows": 14,
+      "students": [
+        {
+          "Column 1": [
+            {
+              "class/section": "X-A1",
+              "roll": [
+                29,
+                30,
+                31,
+                32,
+                33,
+                34,
+                35,
+                36,
+                37,
+                38,
+                39,
+                40,
+                41,
+                42
+              ],
+              "total_students": 14
+            }
+          ],
+          "Column 2": [
+            {
+              "class/section": "X-A(BS)",
+              "roll": [
+                29,
+                30,
+                31,
+                32,
+                33,
+                34,
+                35,
+                36,
+                37,
+                38,
+                39,
+                40,
+                41,
+                42
+              ],
+              "total_students": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "roomNo": "114",
+      "capacity": 28,
+      "columns": 2,
+      "rows": 14,
+      "students": [
+        {
+          "Column 1": [
+            {
+              "class/section": "X-A1",
+              "roll": [
+                43,
+                44,
+                45,
+                46,
+                47,
+                48,
+                49,
+                50,
+                51,
+                52,
+                53,
+                54
+              ],
+              "total_students": 12
+            },
+            {
+              "class/section": "X-A2",
+              "roll": [
+                1,
+                2
+              ],
+              "total_students": 2
+            }
+          ],
+          "Column 2": [
+            {
+              "class/section": "X-A(BS)",
+              "roll": [
+                43,
+                44,
+                45,
+                46,
+                47,
+                48,
+                49,
+                50,
+                51,
+                52,
+                53,
+                54,
+                55,
+                56
+              ],
+              "total_students": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "roomNo": "115",
+      "capacity": 32,
+      "columns": 2,
+      "rows": 16,
+      "students": [
+        {
+          "Column 1": [
+            {
+              "class/section": "X-A2",
+              "roll": [
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18
+              ],
+              "total_students": 16
+            }
+          ],
+          "Column 2": [
+            {
+              "class/section": "X-A(BS)",
+              "roll": [
+                57,
+                58,
+                59,
+                60,
+                61
+              ],
+              "total_students": 5
+            },
+            {
+              "class/section": "X-B(BS)",
+              "roll": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "total_students": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "roomNo": "116",
+      "capacity": 32,
+      "columns": 2,
+      "rows": 16,
+      "students": [
+        {
+          "Column 1": [
+            {
+              "class/section": "X-A2",
+              "roll": [
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30,
+                31,
+                32,
+                33,
+                34
+              ],
+              "total_students": 16
+            }
+          ],
+          "Column 2": [
+            {
+              "class/section": "X-B(BS)",
+              "roll": [
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27
+              ],
+              "total_students": 16
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "roomNo": "117",
+      "capacity": 32,
+      "columns": 2,
+      "rows": 16,
+      "students": [
+        {
+          "Column 1": [
+            {
+              "class/section": "X-A2",
+              "roll": [
+                35,
+                36,
+                37,
+                38,
+                39,
+                40,
+                41,
+                42,
+                43,
+                44,
+                45,
+                46,
+                47,
+                48,
+                49,
+                50
+              ],
+              "total_students": 16
+            }
+          ],
+          "Column 2": [
+            {
+              "class/section": "X-B(BS)",
+              "roll": [
+                28,
+                29,
+                30,
+                31,
+                32,
+                33,
+                34,
+                35,
+                36,
+                37,
+                38,
+                39,
+                40,
+                41,
+                42,
+                43
+              ],
+              "total_students": 16
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "roomNo": "212",
+      "capacity": 40,
+      "columns": 2,
+      "rows": 20,
+      "students": [
+        {
+          "Column 1": [
+            {
+              "class/section": "X-A2",
+              "roll": [
+                51,
+                52,
+                53,
+                54,
+                55
+              ],
+              "total_students": 5
+            },
+            {
+              "class/section": "X-A(HU)",
+              "roll": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "total_students": 15
+            }
+          ],
+          "Column 2": [
+            {
+              "class/section": "X-B(BS)",
+              "roll": [
+                44,
+                45,
+                46,
+                47,
+                48,
+                49,
+                50,
+                51,
+                52,
+                53,
+                54,
+                55,
+                56,
+                57,
+                58,
+                59,
+                60,
+                61
+              ],
+              "total_students": 18
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "roomNo": "213",
+      "capacity": 28,
+      "columns": 2,
+      "rows": 14,
+      "students": [
+        {
+          "Column 1": [
+            {
+              "class/section": "X-A(HU)",
+              "roll": [
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29
+              ],
+              "total_students": 14
+            }
+          ],
+          "Column 2": [
+            {
+              "class/section": "X-B(BS)",
+              "roll": [
+                62,
+                63
+              ],
+              "total_students": 2
+            },
+            {
+              "class/section": "X-C(BS)",
+              "roll": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12
+              ],
+              "total_students": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "roomNo": "215",
+      "capacity": 32,
+      "columns": 2,
+      "rows": 16,
+      "students": [
+        {
+          "Column 1": [
+            {
+              "class/section": "X-A(HU)",
+              "roll": [
+                30,
+                31,
+                32,
+                33,
+                34,
+                35,
+                36,
+                37,
+                38,
+                39,
+                40,
+                41,
+                42,
+                43,
+                44,
+                45
+              ],
+              "total_students": 16
+            }
+          ],
+          "Column 2": [
+            {
+              "class/section": "X-C(BS)",
+              "roll": [
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28
+              ],
+              "total_students": 16
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "roomNo": "217",
+      "capacity": 32,
+      "columns": 2,
+      "rows": 16,
+      "students": [
+        {
+          "Column 1": [
+            {
+              "class/section": "X-A(HU)",
+              "roll": [
+                46,
+                47,
+                48,
+                49,
+                50,
+                51,
+                52,
+                53,
+                54,
+                55,
+                56,
+                57,
+                58,
+                59,
+                60,
+                61
+              ],
+              "total_students": 16
+            }
+          ],
+          "Column 2": [
+            {
+              "class/section": "X-C(BS)",
+              "roll": [
+                29,
+                30,
+                31,
+                32,
+                33,
+                34,
+                35,
+                36,
+                37,
+                38,
+                39,
+                40,
+                41,
+                42,
+                43,
+                44
+              ],
+              "total_students": 16
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "roomNo": "218",
+      "capacity": 32,
+      "columns": 2,
+      "rows": 16,
+      "students": [
+        {
+          "Column 1": [
+            {
+              "class/section": "X-A(HU)",
+              "roll": [
+                62,
+                63,
+                64,
+                65
+              ],
+              "total_students": 4
+            },
+            {
+              "class/section": "X-C(BS)",
+              "roll": [
+                45,
+                46,
+                47,
+                48
+              ],
+              "total_students": 4
+            },
+            {
+              "class/section": "X-C(BS)",
+              "roll": [
+                57,
+                58,
+                59,
+                60,
+                61,
+                62,
+                63,
+                64
+              ],
+              "total_students": 8
+            }
+          ],
+          "Column 2": [
+            {
+              "class/section": "X-C(BS)",
+              "roll": [
+                49,
+                50,
+                51,
+                52,
+                53,
+                54,
+                55,
+                56
+              ],
+              "total_students": 8
+            },
+            {
+              "class/section": "X-C(BS)",
+              "roll": [
+                65,
+                66,
+                67,
+                68,
+                69,
+                70,
+                71,
+                72
+              ],
+              "total_students": 8
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
